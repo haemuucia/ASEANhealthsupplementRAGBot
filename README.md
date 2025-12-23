@@ -35,5 +35,3 @@ The main goal is to build a chatbot that is **useful, factual, and resistant to 
 - Streamlit
 - PyPDF
 
-## Project Structure
-
